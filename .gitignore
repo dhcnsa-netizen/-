@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 抽取与构建产物
+extracted/
+extracted_*/
+output/
+*.docx
+# 但保留 assets 下的样例成品
+!assets/*.docx
+
+# OS
+.DS_Store
+Thumbs.db
